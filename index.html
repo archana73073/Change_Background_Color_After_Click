@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=   , initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: white;
+        }
+        h2{
+            margin-top:20px;
+        }
+        .color-container{
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin: 20px;
+            
+        }
+        .button{
+            width:100px;
+            height: 100px;
+            border: 2px solid black;
+            
+        }
+        #grey{background-color: grey;}
+        #white{background-color: white;}
+        #blue{background-color: blue;}
+        #yellow{background-color: yellow;}
+        #pink{background-color: pink;}
+
+    </style>
+</head>
+<body>
+    <h2>Color Scheme Switcher</h2>
+    <div class="color-container">
+        <div class="button" id="grey">Grey</div>
+        <div class="button" id="white">White</div>
+        <div class="button" id="blue">blue</div>
+        <div class="button" id="yellow">Yellow</div>
+        <div class="button" id="pink">Pink</div>
+    </div>
+    <p>
+        <b>Try clicking on one of the colors above<br>
+        to change the background color of this page!</b>
+    </p>
+
+    <script src="app.js"></script>
+</body>
+</html>
